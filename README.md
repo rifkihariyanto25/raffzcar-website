@@ -1,41 +1,41 @@
 # RAFFZ CAR
 
-Situs web penyewaan mobil RAFFZ CAR berbasis PHP dan MySQL. Proyek ini merupakan proyek pertama RAFFZ Tech dan sudah terhubung dengan payment gateway Midtrans.
+A car rental website for RAFFZ CAR built with PHP and MySQL. It is the first project by RAFFZ Tech and is integrated with the Midtrans payment gateway.
 
-## Fitur
+## Features
 
-- Daftar mobil dan formulir pemesanan
-- Pilihan sewa dengan atau tanpa sopir
-- Pembayaran melalui Midtrans Snap
-- Status dan riwayat pemesanan
-- Panel admin untuk mengelola mobil, sopir, dan pemesanan
+- Car list and booking form
+- Rental with or without a driver
+- Payment through Midtrans Snap
+- Booking status and history
+- Admin panel for managing cars, drivers, and bookings
 
-## Teknologi
+## Tech Stack
 
 - PHP
 - MySQL
-- Midtrans (mode sandbox)
-- HTML, CSS, dan JavaScript
+- Midtrans (sandbox mode)
+- HTML, CSS, and JavaScript
 
-## Struktur Proyek
+## Project Structure
 
-| Lokasi | Isi |
+| Path | Contents |
 |---|---|
-| `Homepage, Listmobil, Kontak, Aboutpage` | Halaman publik |
-| `HalamanSewa, HalamanPembayaran` | Pemesanan dan pembayaran |
-| `StatusPemesananRiwayat` | Status dan riwayat |
-| `Admin` | Panel admin |
-| `midtrans` | Pustaka Midtrans untuk PHP |
+| `Homepage, Listmobil, Kontak, Aboutpage` | Public pages |
+| `HalamanSewa, HalamanPembayaran` | Booking and payment |
+| `StatusPemesananRiwayat` | Status and history |
+| `Admin` | Admin panel |
+| `midtrans` | Midtrans library for PHP |
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: PHP dan MySQL, misalnya melalui XAMPP.
+Prerequisites: PHP and MySQL, for example through XAMPP.
 
-1. Letakkan repositori di dalam folder `htdocs`.
-2. Buat basis data `rental_mobil`, lalu impor berkas `rental_mobil (7).sql`. Koneksi diatur pada `Admin/config/config.php`.
-3. Jalankan Apache dan MySQL.
-4. Buka `http://localhost/raffz/` melalui peramban.
+1. Place the repository inside the `htdocs` folder.
+2. Create a `rental_mobil` database, then import `rental_mobil (7).sql`. The connection is configured in `Admin/config/config.php`.
+3. Start Apache and MySQL.
+4. Open `http://localhost/raffz/` in a browser.
 
-## Catatan
+## Notes
 
-- Sebagian kode merujuk folder `admin`, sedangkan nama folder sebenarnya `Admin`. Perbedaan ini tidak berpengaruh di Windows, tetapi menimbulkan galat di Linux.
+- Some code refers to the folder `admin`, while the actual folder name is `Admin`. This makes no difference on Windows but causes errors on Linux.
