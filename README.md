@@ -39,3 +39,7 @@ Prerequisites: PHP and MySQL, for example through XAMPP.
 ## Notes
 
 - Some code refers to the folder `admin`, while the actual folder name is `Admin`. This makes no difference on Windows but causes errors on Linux.
+
+## License
+
+Copyright (c) 2024 RAFFZ Project. All rights reserved. See [LICENSE](LICENSE). Contact: [Rifki Aditya Hariyanto](https://github.com/rifkihariyanto25).
