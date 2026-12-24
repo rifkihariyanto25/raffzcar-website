@@ -34,7 +34,7 @@ Prerequisites: PHP and MySQL, for example through XAMPP.
 1. Place the repository inside the `htdocs` folder.
 2. Create a `rental_mobil` database, then import `rental_mobil (7).sql`. The connection is configured in `Admin/config/config.php`.
 3. Start Apache and MySQL.
-4. Open `http://localhost/raffz/` in a browser.
+4. Open `http://localhost/raffzcar-website/` in a browser.
 
 ## Notes
 
